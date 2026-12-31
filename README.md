@@ -5,4 +5,3 @@
   <a href="https://github.com/treacheryy/alula"><img src="alula.webp" width="420" alt="Alula, a launcher you set up in code"></a>
 </p>
 
-I write Rust, C++, Python and JavaScript. Website is [imtreacherylol.vercel.app](https://imtreacherylol.vercel.app).
